@@ -1,0 +1,9 @@
+export const GITHUB_API_URL = 'https://api.github.com';
+export const GITHUB_AUTH_URL = 'https://github.com/login/oauth/authorize';
+export const GITHUB_TOKEN_URL = 'https://github.com/login/oauth/access_token';
+export const GITHUB_CLIENT_ID = 'Ov23liL6WOHcxD5aP1xs';
+export const GITHUB_CLIENT_SECRET = '781d42ef30e0224eacac14e2a040a1a65a2c2c75';
+export const GITHUB_SCOPES = ['repo', 'user', 'read:org', 'workflow'].join(' ');
+export const CACHE_TTL = 5 * 60 * 1000;
+export const PAGE_SIZE = 30;
+export const RATE_LIMIT_WARNING_THRESHOLD = 100;
